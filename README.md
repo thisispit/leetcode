@@ -48,10 +48,10 @@ This repository contains my personal solutions implemented in:
 * 🐍 Python
 * C
 
-I focus primarily on **C++** to reinforce my understanding of:
+I focus primarily on **Java** to reinforce my understanding of:
 
-* STL
-* Memory management
+* Collections Framework
+* Object-oriented design and clean code
 
 ## 🎯 Goals
 
